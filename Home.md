@@ -1,1 +1,1 @@
-Welcome to the shinhan_share wiki!
+Welcome to the lock_share wiki!
